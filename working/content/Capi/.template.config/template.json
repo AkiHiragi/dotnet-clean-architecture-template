@@ -1,0 +1,20 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "Aki Hiragi",
+    "classifications": [
+        "Web",
+        "Clean Architecture Project",
+        "API",
+        "Microservice"
+    ],
+    "identity": "akihiragi.cleanarchitecture.template",
+    "name": "Clean Architecture Project by Aki Hiragi",
+    "description": "Микросервис с Clean Architecture. Author: Aki Hiragi (GitHub: @akihiragi)",
+    "shortName": "Capi",
+    "sourceName": "Capi",
+    "preferNameDirectory": true,
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    }
+}
